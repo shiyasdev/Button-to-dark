@@ -1,0 +1,5 @@
+body{
+    box-shadow: 1px 1px 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    transition:1s ease;
+}
